@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: ef881d32ba153064c988ce0de14356db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2908701521214296364
+    second: superhero_ground_shades_0
+  - first:
+      213: 6227906306885735609
+    second: superhero_ground_shades_1
+  - first:
+      213: 7676676272249759377
+    second: superhero_ground_shades_2
+  - first:
+      213: 1418951532730092141
+    second: superhero_ground_shades_3
+  - first:
+      213: 658611111810185147
+    second: superhero_ground_shades_4
+  - first:
+      213: -4670825432089480773
+    second: superhero_ground_shades_5
+  - first:
+      213: -992122633132048909
+    second: superhero_ground_shades_6
+  - first:
+      213: -7268958371064192502
+    second: superhero_ground_shades_7
+  - first:
+      213: -6060216180354462390
+    second: superhero_ground_shades_8
+  - first:
+      213: -6412727821785702070
+    second: superhero_ground_shades_9
+  - first:
+      213: 3891315225783370474
+    second: superhero_ground_shades_10
+  - first:
+      213: 3579456176854102999
+    second: superhero_ground_shades_11
+  - first:
+      213: 1855226324163015711
+    second: superhero_ground_shades_12
+  - first:
+      213: 2682283196326681916
+    second: superhero_ground_shades_13
+  - first:
+      213: -8573801786982386897
+    second: superhero_ground_shades_14
+  - first:
+      213: -856410922811787794
+    second: superhero_ground_shades_15
+  - first:
+      213: 6162309989290183622
+    second: superhero_ground_shades_16
+  - first:
+      213: 3201823794892067484
+    second: superhero_ground_shades_17
+  - first:
+      213: 4588089549912423196
+    second: superhero_ground_shades_18
+  - first:
+      213: -4106788828323965168
+    second: superhero_ground_shades_19
+  - first:
+      213: -379025720782705080
+    second: superhero_ground_shades_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: superhero_ground_shades_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 383
+        width: 29
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21dd916f98cd5820800000000000000
+      internalID: 2908701521214296364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 383
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4d65c0ac7fd6650800000000000000
+      internalID: 6227906306885735609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 447
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196ed179568098a60800000000000000
+      internalID: 7676676272249759377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 351
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a8fdda6e021b310800000000000000
+      internalID: 1418951532730092141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 351
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb73294115bd32900800000000000000
+      internalID: 658611111810185147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb132704405ed2fb0800000000000000
+      internalID: -4670825432089480773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_6
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 319
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdf98eb8b54b32f0800000000000000
+      internalID: -992122633132048909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_7
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 287
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02ed95cfd87f1b90800000000000000
+      internalID: -7268958371064192502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 319
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dc5eb0e79c5eba0800000000000000
+      internalID: -6060216180354462390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_9
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 287
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41e23da50a6107a0800000000000000
+      internalID: -6412727821785702070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 255
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae203eda49ab00630800000000000000
+      internalID: 3891315225783370474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_11
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 223
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d377769d68cca130800000000000000
+      internalID: 3579456176854102999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 223
+        width: 24
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14b0bd23861fb910800000000000000
+      internalID: 1855226324163015711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 159
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d1d001b52693520800000000000000
+      internalID: 2682283196326681916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 191
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f233e4063bcb30980800000000000000
+      internalID: -8573801786982386897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_15
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 159
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f90c9dca6d14f0800000000000000
+      internalID: -856410922811787794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 65
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb8b73394ce48550800000000000000
+      internalID: 6162309989290183622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 31
+        width: 29
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c925fe707c92f6c20800000000000000
+      internalID: 3201823794892067484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_18
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b363c032b2caf30800000000000000
+      internalID: 4588089549912423196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 31
+        width: 29
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0171530c151c107c0800000000000000
+      internalID: -4106788828323965168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_ground_shades_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 31
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ea2087d1e6dbaf0800000000000000
+      internalID: -379025720782705080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      superhero_ground_shades_0: 2908701521214296364
+      superhero_ground_shades_1: 6227906306885735609
+      superhero_ground_shades_10: 3891315225783370474
+      superhero_ground_shades_11: 3579456176854102999
+      superhero_ground_shades_12: 1855226324163015711
+      superhero_ground_shades_13: 2682283196326681916
+      superhero_ground_shades_14: -8573801786982386897
+      superhero_ground_shades_15: -856410922811787794
+      superhero_ground_shades_16: 6162309989290183622
+      superhero_ground_shades_17: 3201823794892067484
+      superhero_ground_shades_18: 4588089549912423196
+      superhero_ground_shades_19: -4106788828323965168
+      superhero_ground_shades_2: 7676676272249759377
+      superhero_ground_shades_20: -379025720782705080
+      superhero_ground_shades_3: 1418951532730092141
+      superhero_ground_shades_4: 658611111810185147
+      superhero_ground_shades_5: -4670825432089480773
+      superhero_ground_shades_6: -992122633132048909
+      superhero_ground_shades_7: -7268958371064192502
+      superhero_ground_shades_8: -6060216180354462390
+      superhero_ground_shades_9: -6412727821785702070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

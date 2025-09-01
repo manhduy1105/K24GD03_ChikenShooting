@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: bb59b66a0ca9a0d49b805963fe2ec310
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 877950258123799679
+    second: superhero_air_shades_0
+  - first:
+      213: -4288553527528328621
+    second: superhero_air_shades_1
+  - first:
+      213: -381980742651673826
+    second: superhero_air_shades_2
+  - first:
+      213: 4604255395210781405
+    second: superhero_air_shades_3
+  - first:
+      213: -4528107007707095172
+    second: superhero_air_shades_4
+  - first:
+      213: -8875628248616421575
+    second: superhero_air_shades_5
+  - first:
+      213: -1921690603170485195
+    second: superhero_air_shades_6
+  - first:
+      213: -2781834063998766772
+    second: superhero_air_shades_7
+  - first:
+      213: 3385723471034402874
+    second: superhero_air_shades_8
+  - first:
+      213: -1361345505012242261
+    second: superhero_air_shades_9
+  - first:
+      213: 1202128769571568309
+    second: superhero_air_shades_10
+  - first:
+      213: 9003696321099534853
+    second: superhero_air_shades_11
+  - first:
+      213: 8158221005843938442
+    second: superhero_air_shades_12
+  - first:
+      213: -7427100683064703799
+    second: superhero_air_shades_13
+  - first:
+      213: 5954821881933542456
+    second: superhero_air_shades_14
+  - first:
+      213: -734723339647063082
+    second: superhero_air_shades_15
+  - first:
+      213: 3507119629716019292
+    second: superhero_air_shades_16
+  - first:
+      213: 5628768220764120709
+    second: superhero_air_shades_17
+  - first:
+      213: 5679818631401902281
+    second: superhero_air_shades_18
+  - first:
+      213: 152936778186387928
+    second: superhero_air_shades_19
+  - first:
+      213: 540713523574205917
+    second: superhero_air_shades_20
+  - first:
+      213: 2136518114517913947
+    second: superhero_air_shades_21
+  - first:
+      213: -4812849568585097690
+    second: superhero_air_shades_22
+  - first:
+      213: 1479713228174280517
+    second: superhero_air_shades_23
+  - first:
+      213: 7317058969856478249
+    second: superhero_air_shades_24
+  - first:
+      213: 2573935947481416833
+    second: superhero_air_shades_25
+  - first:
+      213: 8814564811063122431
+    second: superhero_air_shades_26
+  - first:
+      213: -3233666756486370196
+    second: superhero_air_shades_27
+  - first:
+      213: 2888970395208856578
+    second: superhero_air_shades_28
+  - first:
+      213: 1629514398224778603
+    second: superhero_air_shades_29
+  - first:
+      213: 951706158240296879
+    second: superhero_air_shades_30
+  - first:
+      213: 6595225010945823691
+    second: superhero_air_shades_31
+  - first:
+      213: -8030078399093505108
+    second: superhero_air_shades_32
+  - first:
+      213: -6480660513093054849
+    second: superhero_air_shades_33
+  - first:
+      213: 2510148236937101564
+    second: superhero_air_shades_34
+  - first:
+      213: -5016813846424592964
+    second: superhero_air_shades_35
+  - first:
+      213: 8401895017315822249
+    second: superhero_air_shades_36
+  - first:
+      213: -4036499008869294067
+    second: superhero_air_shades_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: superhero_air_shades_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 671
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c7ee1bb1b1f2c00800000000000000
+      internalID: 877950258123799679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 703
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352fc67d94ffb74c0800000000000000
+      internalID: -4288553527528328621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 672
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e130533d98ee2baf0800000000000000
+      internalID: -381980742651673826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 639
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2e6b633e995ef30800000000000000
+      internalID: 4604255395210781405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 607
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f59acdaaee821c0800000000000000
+      internalID: -4528107007707095172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 639
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937bbca022f63d480800000000000000
+      internalID: -8875628248616421575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_6
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 607
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c21d5f398c455e0800000000000000
+      internalID: -1921690603170485195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 583
+        width: 64
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41b54758a0f469d0800000000000000
+      internalID: -2781834063998766772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 551
+        width: 64
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3845befe818cfe20800000000000000
+      internalID: 3385723471034402874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 447
+        width: 32
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8ab25d9778b1de0800000000000000
+      internalID: -1361345505012242261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 512
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba379c2fb1dea010800000000000000
+      internalID: 1202128769571568309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_11
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 511
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50211a4b91e83fc70800000000000000
+      internalID: 9003696321099534853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 479
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c357cd7c2d73170800000000000000
+      internalID: 8158221005843938442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 415
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c40eda7743ade890800000000000000
+      internalID: -7427100683064703799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 448
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8343f5d93f6c3a250800000000000000
+      internalID: 5954821881933542456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_15
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 416
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbe52ce30dbdc5f0800000000000000
+      internalID: -734723339647063082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 385
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58d502c8bacba030800000000000000
+      internalID: 3507119629716019292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_17
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 351
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58627a1dfd66d1e40800000000000000
+      internalID: 5628768220764120709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 385
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c01b59c3f4c2de40800000000000000
+      internalID: 5679818631401902281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_19
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 351
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d174e080375f1200800000000000000
+      internalID: 152936778186387928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 327
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddde3e9b510018700800000000000000
+      internalID: 540713523574205917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_21
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 328
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b511708c7ef66ad10800000000000000
+      internalID: 2136518114517913947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 295
+        width: 64
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ed71321d2553db0800000000000000
+      internalID: -4812849568585097690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_23
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 255
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54746c6575ff88410800000000000000
+      internalID: 1479713228174280517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 223
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c81ea9d5a6b8560800000000000000
+      internalID: 7317058969856478249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_25
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 223
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1840d306b1578b320800000000000000
+      internalID: 2573935947481416833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_26
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 255
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9531d7eff935a70800000000000000
+      internalID: 8814564811063122431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 192
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ce3a9b735bf13d0800000000000000
+      internalID: -3233666756486370196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 159
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2043b0d944fa71820800000000000000
+      internalID: 2888970395208856578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 160
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65829e26b23d9610800000000000000
+      internalID: 1629514398224778603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_30
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 192
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafe67465b3253d00800000000000000
+      internalID: 951706158240296879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_31
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 95
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc392375432f68b50800000000000000
+      internalID: 6595225010945823691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 127
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca38e7fbd3e6f8090800000000000000
+      internalID: -8030078399093505108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_33
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 96
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e003f69911016a0800000000000000
+      internalID: -6480660513093054849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0853ca586d5d220800000000000000
+      internalID: 2510148236937101564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdd99b0362b06ab0800000000000000
+      internalID: -5016813846424592964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_36
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 64
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaeb3bc007899470800000000000000
+      internalID: 8401895017315822249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: superhero_air_shades_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d002128a9897bf7c0800000000000000
+      internalID: -4036499008869294067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      superhero_air_shades_0: 877950258123799679
+      superhero_air_shades_1: -4288553527528328621
+      superhero_air_shades_10: 1202128769571568309
+      superhero_air_shades_11: 9003696321099534853
+      superhero_air_shades_12: 8158221005843938442
+      superhero_air_shades_13: -7427100683064703799
+      superhero_air_shades_14: 5954821881933542456
+      superhero_air_shades_15: -734723339647063082
+      superhero_air_shades_16: 3507119629716019292
+      superhero_air_shades_17: 5628768220764120709
+      superhero_air_shades_18: 5679818631401902281
+      superhero_air_shades_19: 152936778186387928
+      superhero_air_shades_2: -381980742651673826
+      superhero_air_shades_20: 540713523574205917
+      superhero_air_shades_21: 2136518114517913947
+      superhero_air_shades_22: -4812849568585097690
+      superhero_air_shades_23: 1479713228174280517
+      superhero_air_shades_24: 7317058969856478249
+      superhero_air_shades_25: 2573935947481416833
+      superhero_air_shades_26: 8814564811063122431
+      superhero_air_shades_27: -3233666756486370196
+      superhero_air_shades_28: 2888970395208856578
+      superhero_air_shades_29: 1629514398224778603
+      superhero_air_shades_3: 4604255395210781405
+      superhero_air_shades_30: 951706158240296879
+      superhero_air_shades_31: 6595225010945823691
+      superhero_air_shades_32: -8030078399093505108
+      superhero_air_shades_33: -6480660513093054849
+      superhero_air_shades_34: 2510148236937101564
+      superhero_air_shades_35: -5016813846424592964
+      superhero_air_shades_36: 8401895017315822249
+      superhero_air_shades_37: -4036499008869294067
+      superhero_air_shades_4: -4528107007707095172
+      superhero_air_shades_5: -8875628248616421575
+      superhero_air_shades_6: -1921690603170485195
+      superhero_air_shades_7: -2781834063998766772
+      superhero_air_shades_8: 3385723471034402874
+      superhero_air_shades_9: -1361345505012242261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

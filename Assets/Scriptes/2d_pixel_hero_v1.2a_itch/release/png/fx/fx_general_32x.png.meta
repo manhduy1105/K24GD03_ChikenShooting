@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 05af973feb7cac5489e163f3b7589bf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3185445567351841188
+    second: fx_general_32x_0
+  - first:
+      213: -8925016322003482906
+    second: fx_general_32x_1
+  - first:
+      213: -6024494383298238722
+    second: fx_general_32x_2
+  - first:
+      213: -4798655900273168282
+    second: fx_general_32x_3
+  - first:
+      213: 793306007717314881
+    second: fx_general_32x_4
+  - first:
+      213: -4745160473909231372
+    second: fx_general_32x_5
+  - first:
+      213: -2917283293107397781
+    second: fx_general_32x_6
+  - first:
+      213: 5835304387342232269
+    second: fx_general_32x_7
+  - first:
+      213: -378724603382384262
+    second: fx_general_32x_8
+  - first:
+      213: 8893767320536857567
+    second: fx_general_32x_9
+  - first:
+      213: -38289705283726458
+    second: fx_general_32x_10
+  - first:
+      213: 2085949806814696316
+    second: fx_general_32x_11
+  - first:
+      213: -3144741077848906398
+    second: fx_general_32x_12
+  - first:
+      213: -2099539551219489067
+    second: fx_general_32x_13
+  - first:
+      213: 4877589030801028829
+    second: fx_general_32x_14
+  - first:
+      213: 3672060641886233101
+    second: fx_general_32x_15
+  - first:
+      213: -7895357724486221776
+    second: fx_general_32x_16
+  - first:
+      213: -293607470295601243
+    second: fx_general_32x_17
+  - first:
+      213: 8194410917743584689
+    second: fx_general_32x_18
+  - first:
+      213: 750840721573080790
+    second: fx_general_32x_19
+  - first:
+      213: -242683092272510626
+    second: fx_general_32x_20
+  - first:
+      213: -4308338931227186663
+    second: fx_general_32x_21
+  - first:
+      213: 6742200883214737737
+    second: fx_general_32x_22
+  - first:
+      213: -3314444750536651568
+    second: fx_general_32x_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_general_32x_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 86
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e96aa32260bc3d0800000000000000
+      internalID: -3185445567351841188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 69
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e64b6021f8f32480800000000000000
+      internalID: -8925016322003482906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_2
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 86
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef62c2c0742b46ca0800000000000000
+      internalID: -6024494383298238722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_3
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 62
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660b2e012efb76db0800000000000000
+      internalID: -4798655900273168282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_4
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 63
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1418c246c93620b00800000000000000
+      internalID: 793306007717314881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 67
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f08a6e90bdc52eb0800000000000000
+      internalID: -4745160473909231372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 67
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bd6252d4ab387d0800000000000000
+      internalID: -2917283293107397781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 45
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaefcb6c6a2bf050800000000000000
+      internalID: 5835304387342232269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 49
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7931b3daff7ebaf0800000000000000
+      internalID: -378724603382384262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_9
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 44
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbb39fb1420d6b70800000000000000
+      internalID: 8893767320536857567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_10
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 45
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683520647b7f77ff0800000000000000
+      internalID: -38289705283726458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 49
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c731c762c48c2fc10800000000000000
+      internalID: 2085949806814696316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_12
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 46
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265ac38b6a2ab54d0800000000000000
+      internalID: -3144741077848906398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_13
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 57
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6eda9e6efecd2e0800000000000000
+      internalID: -2099539551219489067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_14
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 53
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6bc35816da0b340800000000000000
+      internalID: 4877589030801028829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 37
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d026259c2b7c5f230800000000000000
+      internalID: 3672060641886233101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 37
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030cc512bfd0e6290800000000000000
+      internalID: -7895357724486221776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 37
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af21a5bf85ecebf0800000000000000
+      internalID: -293607470295601243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_18
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 33
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b560b7505568b170800000000000000
+      internalID: 8194410917743584689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_19
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 35
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dee24c78a58b6a00800000000000000
+      internalID: 750840721573080790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_20
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 33
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e598a1c6301d1acf0800000000000000
+      internalID: -242683092272510626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_21
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa7309194b534c0800000000000000
+      internalID: -4308338931227186663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_22
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941e6584bfb119d50800000000000000
+      internalID: 6742200883214737737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_general_32x_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcca906f0ab002d0800000000000000
+      internalID: -3314444750536651568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_general_32x_0: -3185445567351841188
+      fx_general_32x_1: -8925016322003482906
+      fx_general_32x_10: -38289705283726458
+      fx_general_32x_11: 2085949806814696316
+      fx_general_32x_12: -3144741077848906398
+      fx_general_32x_13: -2099539551219489067
+      fx_general_32x_14: 4877589030801028829
+      fx_general_32x_15: 3672060641886233101
+      fx_general_32x_16: -7895357724486221776
+      fx_general_32x_17: -293607470295601243
+      fx_general_32x_18: 8194410917743584689
+      fx_general_32x_19: 750840721573080790
+      fx_general_32x_2: -6024494383298238722
+      fx_general_32x_20: -242683092272510626
+      fx_general_32x_21: -4308338931227186663
+      fx_general_32x_22: 6742200883214737737
+      fx_general_32x_23: -3314444750536651568
+      fx_general_32x_3: -4798655900273168282
+      fx_general_32x_4: 793306007717314881
+      fx_general_32x_5: -4745160473909231372
+      fx_general_32x_6: -2917283293107397781
+      fx_general_32x_7: 5835304387342232269
+      fx_general_32x_8: -378724603382384262
+      fx_general_32x_9: 8893767320536857567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
